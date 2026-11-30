@@ -1,6 +1,7 @@
 {
   "offline_mode": false,
   "login_type_app":"APP",
+  "appver": "0.0.0.25",
   "login_type": "EDGE",
   "tokenpopup": "SUPERMAN|GADAR",
    "rangerapp": "VALL.dll",
