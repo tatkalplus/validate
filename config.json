@@ -1,11 +1,11 @@
 {
-  "offline_mode": true,
+  "offline_mode": false,
   "login_type_app":"APP",
   "appver": "0.0.0.25",
   "login_type": "EDGE",
   "tokenpopup": "SUPERMAN|GADAR",
    "rangerapp": "VALL.dll",
-  "primary": "https://plusbotservise.online/license/user.php",
+  "primary": "https://plusbotservise.online/user.php",
   "backup1": "https://http://sujanplus.online/user.php",
   "backup2": "https://plusvalidation.in/validate/user.php",
   "appfilename": "https://plusvalidation.in/validate/appdll.php",
