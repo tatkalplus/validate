@@ -1,5 +1,5 @@
 {
-  "offline_mode": false,
+  "offline_mode": true,
   "login_type_app":"APP",
   "appver": "0.0.0.25",
   "login_type": "EDGE",
