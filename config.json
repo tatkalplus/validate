@@ -20,8 +20,13 @@
   "token_api2": "https://pluspanel.online/validate/get_tokens.php",
   "cache_directory":"C:\\ProgramData\\Microsoft\\Windows\\Caches",
   "cache_directory2":"C:\\ProgramData\\Microsoft\\Windows\\Caches",
-  "get_token": "VALL.dll",
+   "get_token": "VALL.dll",
    "superAuto_token": "VALL_SUPER.dll",
+   "update_url": "https://plusvalidation.in/validate/TATKAL_PLUS.exe",
+  "update_sha256": "",
+  "maintenance_mode": false,
+  "maintenance_message": "Server under maintenance",
+  "app_name": "TATKAL_PLUS",
   "telegram_link": "https://t.me/+BAhVm8QkYzdlNTY1",
   "whatsapp_link": "https://chat.whatsapp.com/LvMRlBcLfowJkPzX7tSnOr"
 }
