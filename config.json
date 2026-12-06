@@ -22,7 +22,7 @@
   "cache_directory2":"C:\\ProgramData\\Microsoft\\Windows\\Caches",
    "get_token": "VALL.dll",
    "superAuto_token": "VALL_SUPER.dll", 
-  "update_sha256": "B40882AD24FDF0C0AE5DB403B32A1E211B9D825319B8FABAC6680574BAE436E3",
+  "update_sha256": "DF21F9EA4AAC0F577FEA9C21A03AF208EF47C7741D4EF21498A17AED5E541F28",
   "maintenance_mode": false,
   "maintenance_message": "Server under maintenance",
   "app_name": "TATKAL_PLUS",
